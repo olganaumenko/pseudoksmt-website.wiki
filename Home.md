@@ -1,0 +1,63 @@
+https://docs.oracle.com/javase/tutorial/uiswing/layout/using.html
+https://github.com/marketplace/actions/github-wiki-action
+https://github.com/marketplace/actions/strip-markdown-extensions-from-links-action
+https://dev.to/lauragift21/how-to-switch-logo-in-dark-mode-2355
+https://talk.jekyllrb.com/t/yet-another-github-pages-build-error-thread/7241/2
+https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/testing-your-github-pages-site-locally-with-jekyll
+http://jekyllrb.com/docs/github-pages/
+https://jekyllrb.com/tutorials/navigation/#scenario-3-two-level-navigation-list
+https://arxiv.org/abs/1805.11006v1
+https://xakep.ru/2013/09/11/61232/
+https://www.moncefbelyamani.com/making-github-pages-work-with-latest-jekyll/
+https://github.com/limjh16/jekyll-action-ts
+https://sighingnow.github.io/jekyll-gitbook/
+https://squidfunk.github.io/mkdocs-material/
+https://www.tabnine.com/blog/ai-unit-test-generation/
+https://ru.wikipedia.org/wiki/%D0%90%D0%BB%D0%B3%D0%BE%D1%80%D0%B8%D1%82%D0%BC_CDCL
+https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BD%D1%8A%D1%8E%D0%BD%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D0%B0%D1%8F_%D0%BD%D0%BE%D1%80%D0%BC%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D1%84%D0%BE%D1%80%D0%BC%D0%B0
+https://martintrojer.github.io/software/2011/11/02/symbolic-execution
+Emotional Design by Don Norman
+http://old.math.nsc.ru/AP/ScientificDiscovery/
+https://research.yandex.com/blog/how-to-validate-validation-measures
+https://linuxhint.com/run-docker-in-wsl-without-docker-desktop/
+https://unix.stackexchange.com/questions/667940/how-to-install-docker-engine-in-macos-without-docker-desktop
+https://pilsniak.com/how-to-install-docker-on-mac-os-using-brew
+https://noeonresearch.notion.site/ML-vs-AGI-a5ad26f86f7f482ebd2ca2e988eb2f64
+https://www.youtube.com/watch?v=Yw3AIj-scC0
+https://medium.com/perry-street-software-engineering/the-unit-testing-diet-part-ii-408cd5ffb822
+https://refactoring.guru/design-patterns/factory-method
+https://www.brighttalk.com/webcast/18694/585121?utm_source=Parasoft&utm_medium=brighttalk&utm_campaign=585121
+https://cs.brown.edu/courses/
+Nick Volynkin talk on TechWriting
+AGI conference: Time To Move On: AI And Cognitive Science Need A Divorce
+https://www.youtube.com/watch?v=SLuYl5620h0
+https://www.youtube.com/watch?v=4u_gS7b1-yc
+https://plainenglish.io/blog/setting-up-python-on-windows-subsystem-for-linux-wsl-26510f1b2d80
+https://python.plainenglish.io/managing-a-python-project-properly-89d1dc89e313
+https://github.com/nextgis/kotlin_sphinx
+https://medium.com/@jdxcode/12-factor-cli-apps-dd3c227a0e46
+https://clig.dev/
+https://smallstep.com/blog/the-poetics-of-cli-command-names/
+https://www.sciencedirect.com/science/article/abs/pii/016412128790032X
+https://dl.acm.org/doi/10.1145/2568225.2568252
+https://www.researchgate.net/publication/2954431_Program_comprehension_during_software_maintenance_and_evolution
+https://www.javaguides.net/2018/10/20-free-open-source-projects-using-spring-framework.html
+https://docs.spring.io/spring-framework/docs/4.3.15.RELEASE/spring-framework-reference/html/aop.html
+https://heisenbug.ru/talks/39zmujl7TB542jPrRz1T92/?referer=/archive/2019%20Piter/talks/
+http://iterater.github.io/
+https://lp.jetbrains.com/research/ml_methods/projects/
+https://www.deeplearning.ai/short-courses/chatgpt-prompt-engineering-for-developers/
+https://docker-curriculum.com/
+https://kuzevanov.ru/linux/15-%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80%D0%BE%D0%B2-%D0%BA%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D1%8B-ls.html
+https://doka.guide/
+https://phoenixnap.com/kb/docker-volumes#ftoc-heading-8
+https://atlassian-python-api.readthedocs.io/index.html
+OPTIONS - ARGUMENTS - FLAGS
+Python `click` library
+https://cakeinpanic.medium.com/github-actions-%D0%B1%D0%B0%D0%B7%D0%B0-2501445e7392
+https://cakeinpanic.medium.com/github-actions-%D0%BF%D0%B8%D1%88%D0%B5%D0%BC-%D1%81%D0%B2%D0%BE%D0%B9-8eb0a05c3e8a
+https://machinelearning.apple.com/research/feedback-effect
+https://machinelearning.apple.com/research/mirroring-to-build-trust-in-digital-assistants
+https://linux.die.net/man/7/man-pages
+https://asciidoc.org/
+https://github.com/rpcope1/PythonConfluenceAPI
